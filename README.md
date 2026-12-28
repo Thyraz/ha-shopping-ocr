@@ -14,7 +14,7 @@ update your [Bring!](https://www.home-assistant.io/integrations/bring/) list.
 You’ll need Home Assistant 2026.12 or later, Bring! and an
 [AI Task](https://www.home-assistant.io/integrations/ai_task/) that can read photos.
 
-[![Open Shopping OCR in the Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=Thyraz&repository=ha-Shopping-ocr&category=integration)
+[![Open Shopping OCR in the Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=Thyraz&repository=ha-shopping-ocr&category=integration)
 
 1. Use the button above to add the repository, install Shopping OCR and restart Home Assistant.
 2. Under **Settings → Devices & services**, add **Shopping OCR** and choose your AI task.
