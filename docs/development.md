@@ -74,10 +74,22 @@ For a release, match the tag to the versions in `manifest.json` and
 [`hacs.json`](../hacs.json). The [Marketplace](https://contributors.home-assistant.io/marketplace/guides/releases/)
 extracts it directly into the integration folder.
 
-For version 0.2.0, Core 2026.12.2 passed all 147 Python tests and the
-dashboard installation, update and removal checks using the packaged
-files. All 44 Chromium and Firefox card tests passed. The local checks
-used simulated providers and did not install from the public Marketplace.
+Shopping OCR 0.2.0 passed all 147 Python tests on Core 2026.12.2 and
+2026.11.0. The packaged dashboard also passed installation, update and
+removal checks on both versions with simulated providers. These tests
+extract the ZIP locally. [`hacs.json`](../hacs.json) now sets the Marketplace
+minimum to 2026.11.0. The 0.2.0 tag still specifies 2026.12.0.
+
+After manual extraction of the 0.2.0 ZIP, setup failed on Core 2026.9.0,
+2026.9.4 and 2026.10.4. These versions expect `async_setup_entry` to return a boolean.
+A separate test supplied that return value and the scan failed with HTTP 502
+before the provider received the photo. The [older AI Task resolver](https://github.com/home-assistant/core/blob/2026.10.4/homeassistant/components/ai_task/task.py#L52-L93)
+expects a file path for custom media sources. The [2026.11 resolver](https://github.com/home-assistant/core/blob/2026.11.0/homeassistant/components/ai_task/task.py#L82-L100)
+can read the card’s image through `async_get_media_image`.
+
+All 44 Chromium and Firefox card tests passed. A separate check used
+a synthetic JPEG with GPS coordinates, XMP metadata and a JPEG comment.
+Both browsers removed all three from camera and gallery uploads.
 
 ## Try the native dialogs
 
