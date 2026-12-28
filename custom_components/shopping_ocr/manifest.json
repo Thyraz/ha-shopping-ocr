@@ -1,0 +1,14 @@
+{
+  "domain": "shopping_ocr",
+  "name": "Shopping OCR",
+  "categories": ["productivity_information.shopping_groceries"],
+  "codeowners": ["@Thyraz"],
+  "config_flow": true,
+  "dependencies": ["ai_task", "frontend", "http", "media_source", "todo"],
+  "documentation": "https://github.com/Thyraz/ha-Shopping-ocr#readme",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/Thyraz/ha-Shopping-ocr/issues",
+  "single_config_entry": true,
+  "version": "0.2.0"
+}

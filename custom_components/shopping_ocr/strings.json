@@ -1,0 +1,85 @@
+{
+  "title": "Shopping OCR",
+  "config": {
+    "step": {
+      "user": {
+        "title": "AI task and list matching",
+        "data": {
+          "ai_task": "AI task",
+          "send_items": "Send Bring! items to the AI task"
+        },
+        "data_description": {
+          "ai_task": "Choose a task that can generate data and process photos. Select the model in the provider integration.",
+          "send_items": "To match items, the AI receives the names and descriptions of open and recently used items on your Bring! list. If you turn this off, Shopping OCR adds each selected item without checking whether it’s already on your list. This can create duplicates."
+        }
+      }
+    },
+    "abort": {
+      "no_task": "No compatible AI task is available. Set up a task that supports data generation and image attachments, then try again."
+    },
+    "error": {
+      "invalid_task": "This task is no longer available or lacks the required features. Choose another task."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Shopping OCR",
+        "menu_options": {
+          "settings": "AI task and list matching",
+          "prompt": "Edit recognition prompt",
+          "reset": "Restore default prompt",
+          "diagnostics": "Error diagnostics"
+        }
+      },
+      "diagnostics": {
+        "title": "Error diagnostics",
+        "description": "When the AI returns an invalid response, Shopping OCR logs the reason and, when available, the field and line number.",
+        "data": {
+          "log_fields": "Log field values on errors for 24 hours"
+        },
+        "data_description": {
+          "log_fields": "This can put items from all users’ shopping notes and Bring! lists in the Home Assistant log. The switch turns off automatically after 24 hours. Existing log entries may remain longer."
+        }
+      },
+      "settings": {
+        "title": "AI task and list matching",
+        "data": {
+          "ai_task": "AI task",
+          "send_items": "Send Bring! items to the AI task"
+        },
+        "data_description": {
+          "ai_task": "Choose a task that can generate data and process photos. Select the model in the provider integration.",
+          "send_items": "To match items, the AI receives the names and descriptions of open and recently used items on your Bring! list. If you turn this off, Shopping OCR adds each selected item without checking whether it’s already on your list. This can create duplicates."
+        }
+      },
+      "prompt": {
+        "title": "Edit recognition prompt",
+        "description": "Adjust the rules and examples for all cards. The integration supplies the response format and includes list data when matching is on.",
+        "data": {
+          "prompt": "Recognition prompt"
+        }
+      },
+      "reset": {
+        "title": "Restore the default prompt?",
+        "description": "This replaces your custom prompt with the current default. Your task and list matching settings will stay the same.",
+        "submit": "Restore default"
+      }
+    },
+    "abort": {
+      "no_task": "No compatible AI task is available. Set up a task that supports data generation and image attachments, then try again."
+    },
+    "error": {
+      "invalid_task": "This task is no longer available or lacks the required features. Choose another task.",
+      "empty_prompt": "Enter a recognition prompt."
+    }
+  },
+  "exceptions": {
+    "task_unavailable": {
+      "message": "The selected AI task is unavailable or lacks the required features."
+    },
+    "list_unavailable": {
+      "message": "The selected Bring! list is unavailable."
+    }
+  }
+}

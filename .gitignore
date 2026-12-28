@@ -1,0 +1,39 @@
+# Local planning material and private test data
+/HANDOFF.md
+/.local/
+/private/
+/snapshots/
+/.env
+/.env.*
+!.env.example
+secrets.yaml
+.storage/
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Python and local Home Assistant environments
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Frontend builds and browser test output
+/custom_components/shopping_ocr/www/
+node_modules/
+dist/*
+!/dist/README.md
+coverage/
+*.tsbuildinfo
+playwright-report/
+test-results/
+
+# Editors and operating systems
+.idea/
+.DS_Store

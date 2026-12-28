@@ -1,0 +1,85 @@
+{
+  "title": "Shopping OCR",
+  "config": {
+    "step": {
+      "user": {
+        "title": "KI-Aufgabe und Listenabgleich",
+        "data": {
+          "ai_task": "KI-Aufgabe",
+          "send_items": "Bring!-Artikel an die KI senden"
+        },
+        "data_description": {
+          "ai_task": "Wähle eine KI-Aufgabe, die Daten erzeugen und Fotos verarbeiten kann. Das Modell legst du beim Anbieter in Home Assistant fest.",
+          "send_items": "Zum Abgleich erhält die KI die Namen und Beschreibungen offener und zuletzt verwendeter Bring!-Artikel. Schaltest du diese Option aus, fügt Shopping OCR alle ausgewählten Artikel neu hinzu, ohne sie mit deiner Bring!-Liste abzugleichen. So können doppelte Einträge entstehen."
+        }
+      }
+    },
+    "abort": {
+      "no_task": "Es ist keine geeignete KI-Aufgabe verfügbar. Richte eine KI-Aufgabe mit Datenerzeugung und Bildanhängen ein und versuche es erneut."
+    },
+    "error": {
+      "invalid_task": "Diese KI-Aufgabe ist nicht mehr verfügbar oder unterstützt die benötigten Funktionen nicht. Wähle eine andere."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Shopping OCR",
+        "menu_options": {
+          "settings": "KI-Aufgabe und Listenabgleich",
+          "prompt": "Erkennungsprompt bearbeiten",
+          "reset": "Standardprompt wiederherstellen",
+          "diagnostics": "Fehlerdiagnose"
+        }
+      },
+      "diagnostics": {
+        "title": "Fehlerdiagnose",
+        "description": "Bei ungültigen KI-Antworten protokolliert Shopping OCR den Grund und, soweit bekannt, das Feld und die Zeilennummer.",
+        "data": {
+          "log_fields": "Feldwerte bei Fehlern für 24 Stunden protokollieren"
+        },
+        "data_description": {
+          "log_fields": "Damit können Einträge von Einkaufszetteln und aus Bring!-Listen aller Nutzer im Home-Assistant-Protokoll erscheinen. Die Aufzeichnung der Feldwerte endet nach 24 Stunden. Vorhandene Einträge können länger gespeichert bleiben."
+        }
+      },
+      "settings": {
+        "title": "KI-Aufgabe und Listenabgleich",
+        "data": {
+          "ai_task": "KI-Aufgabe",
+          "send_items": "Bring!-Artikel an die KI senden"
+        },
+        "data_description": {
+          "ai_task": "Wähle eine KI-Aufgabe, die Daten erzeugen und Fotos verarbeiten kann. Das Modell legst du beim Anbieter in Home Assistant fest.",
+          "send_items": "Zum Abgleich erhält die KI die Namen und Beschreibungen offener und zuletzt verwendeter Bring!-Artikel. Schaltest du diese Option aus, fügt Shopping OCR alle ausgewählten Artikel neu hinzu, ohne sie mit deiner Bring!-Liste abzugleichen. So können doppelte Einträge entstehen."
+        }
+      },
+      "prompt": {
+        "title": "Erkennungsprompt bearbeiten",
+        "description": "Passe die Regeln und Beispiele für alle Karten an. Die Integration ergänzt das Antwortformat und bei aktiviertem Abgleich die Listendaten.",
+        "data": {
+          "prompt": "Erkennungsprompt"
+        }
+      },
+      "reset": {
+        "title": "Standardprompt wiederherstellen?",
+        "description": "Dein eigener Prompt wird durch den aktuellen Standard ersetzt. KI-Aufgabe und Listenabgleich bleiben unverändert.",
+        "submit": "Wiederherstellen"
+      }
+    },
+    "abort": {
+      "no_task": "Es ist keine geeignete KI-Aufgabe verfügbar. Richte eine KI-Aufgabe mit Datenerzeugung und Bildanhängen ein und versuche es erneut."
+    },
+    "error": {
+      "invalid_task": "Diese KI-Aufgabe ist nicht mehr verfügbar oder unterstützt die benötigten Funktionen nicht. Wähle eine andere.",
+      "empty_prompt": "Gib einen Erkennungsprompt ein."
+    }
+  },
+  "exceptions": {
+    "task_unavailable": {
+      "message": "Die ausgewählte KI-Aufgabe ist nicht verfügbar oder unterstützt keine Bildanalyse."
+    },
+    "list_unavailable": {
+      "message": "Die ausgewählte Bring!-Liste ist nicht verfügbar."
+    }
+  }
+}

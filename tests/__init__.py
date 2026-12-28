@@ -1,0 +1,1 @@
+"""Local Shopping OCR tests."""

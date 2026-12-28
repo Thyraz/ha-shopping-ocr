@@ -1,0 +1,11 @@
+{
+  "lines": [
+    {"raw": "3 Milch Lactose", "name": "Milch", "specification": "3 Lactose", "ref": "O2", "match": "quantity_change", "uncertain": false, "crossed_out": false},
+    {"raw": "500 g Butter", "name": "Butter", "specification": "500 g", "ref": "O1", "match": "quantity_change", "uncertain": false, "crossed_out": false},
+    {"raw": "1,5 kg Äpfel", "name": "Äpfel", "specification": "1,5 kg", "ref": "NONE", "match": "new", "uncertain": false, "crossed_out": false},
+    {"raw": "Karotten", "name": "Möhren", "specification": "", "ref": "R1", "match": "reactivate", "uncertain": false, "crossed_out": false},
+    {"raw": "Tee", "name": "Tee", "specification": "", "ref": "NONE", "match": "new", "uncertain": false, "crossed_out": true},
+    {"raw": "Brot", "name": "Brot", "specification": "", "ref": "NONE", "match": "new", "uncertain": true, "crossed_out": false},
+    {"raw": "Brot", "name": "Brot", "specification": "", "ref": "NONE", "match": "new", "uncertain": true, "crossed_out": false}
+  ]
+}
